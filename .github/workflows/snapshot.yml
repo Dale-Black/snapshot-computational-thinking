@@ -28,7 +28,7 @@ env:
   WASMTOOLS_SHA256: c3bf279c10e8ca37262773c829efd45423b5efeeb93ba1dc17baf25d9479074c
   SNAPSHOT_OPTIMIZE: size
   SNAPSHOT_ORACLE_SAMPLES: "5"
-  SNAPSHOT_INGEST_URL: __INGEST_URL__
+  SNAPSHOT_INGEST_URL: https://snapshot.show
 
 # Build model (general, one-size-fits-most):
 #   discover → detect app vs collection + list notebooks, and WARM the Julia depot
