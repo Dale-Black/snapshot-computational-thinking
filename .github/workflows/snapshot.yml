@@ -1,5 +1,3 @@
-# Managed by Snapshot. Unknown edits are never overwritten automatically.
-# snapshot-workflow-version: snapshot-v0.2.1-node24
 name: Snapshot — build & publish
 on:
   push:
@@ -21,8 +19,8 @@ env:
   # Immutable audited inputs for the free-tier test. Upgrade deliberately.
   SNAPSHOT_WT_REF: cadb908093efee3b08a065f50930d3337916391d # WasmTarget main (2026-07-14)
   SNAPSHOT_ENGINE_REF: 6d8157ae00ece37d64d65ed11baa7a07edfc1b08 # Snapshot.jl v0.2.1 (bundled Node 24 verifier)
-  SNAPSHOT_EXPORT_SHA256: dfa9b03bd1099e86a9ee00c02495e3e7a86cac2a0ad3115045e8e869aa9fe1e4
-  SNAPSHOT_COLLECTION_SHA256: d51830bd0932e21503f5dba9418649ac74e5b3e7148153f49a0c302ee4d428bc
+  SNAPSHOT_EXPORT_SHA256: d0ada19278cd9c8695b1010630c42ff736bc359a0d39d945d7ac7c0d6b8babb0
+  SNAPSHOT_COLLECTION_SHA256: 513765d76abcd7046af6d56a80b87190425f03cf78617c71409606a99bd03bf0
   SNAPSHOT_UPLOAD_SHA256: 318bbffce0d18336b1e172963fa7feeb12b648cd1be37a46ca2d6f95213dc4c7
   BINARYEN_VERSION: version_125
   WASMTOOLS_VERSION: 1.244.0
@@ -30,7 +28,7 @@ env:
   WASMTOOLS_SHA256: c3bf279c10e8ca37262773c829efd45423b5efeeb93ba1dc17baf25d9479074c
   SNAPSHOT_OPTIMIZE: size
   SNAPSHOT_ORACLE_SAMPLES: "5"
-  SNAPSHOT_INGEST_URL: https://snapshot.show
+  SNAPSHOT_INGEST_URL: __INGEST_URL__
 
 # Build model (general, one-size-fits-most):
 #   discover → detect app vs collection + list notebooks, and WARM the Julia depot
