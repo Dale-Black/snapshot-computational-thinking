@@ -1,13 +1,12 @@
 title = "Computational Thinking"
 type  = "collection"
-theme = "fun-light"
+theme = "formal-light"
 home  = "index.jl"
 
 # Folders = modules. Each [[modules]] block names a top-level subfolder and its
 # label; the sidebar renders one collapsible grouped section per module in this
-# order. `open` sets whether the group starts expanded (default true); the group
-# also auto-expands on whichever page's notebook lives inside it. Drop a new
-# folder + a block here to add a module — nothing else needed.
+# order. open sets whether the group starts expanded (default true); the group
+# also auto-expands on whichever page lives inside it.
 [[modules]]
 dir   = "module1"
 title = "Images, Transformations & Abstractions"
